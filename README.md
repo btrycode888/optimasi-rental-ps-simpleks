@@ -27,6 +27,6 @@ Program desktop berbasis **Python (PySide6)** yang dibuat untuk proyek UAS mata 
 3. Jalankan RO_RentalPS_Simpleks.py
 
 ## Cara Menjalankan Program Aplikasi
-1. Unduh file App_Optimasi_Pendapatan_RentalPS.exe
+1. Unduh file App_Optimasi_Pendapatan_RentalPS.exe pada bagian release di github dengan title "Aplikasi Optimasi Pendapatan Rental PS v1.0 (Windows)"
 2. Lalu jalankan App_Optimasi_Pendapatan_RentalPS.exe
 3. Catatan kecil: Saat pertama kali dibuka di Windows, mungkin muncul peringatan Windows Defender SmartScreen karena aplikasi tidak bertanda tangan digital—cukup sarankan klik More info → Run anyway.
